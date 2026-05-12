@@ -1,0 +1,46 @@
+.event-form-wrapper {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  margin-bottom: 32px;
+  animation: fadeInUp 0.3s ease;
+  transition: border-color 0.2s;
+}
+
+.event-form-wrapper:hover {
+  border-color: rgba(108, 99, 255, 0.4);
+}
+
+.event-form-wrapper.is-edit {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-accent);
+}
+
+.event-form-title {
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.event-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.event-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.event-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  filter: invert(0.7);
+  cursor: pointer;
+}
